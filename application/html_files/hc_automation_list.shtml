@@ -143,13 +143,7 @@ body {
 
   <div class="sidenav">
     <a href="/hc_automation_list.shtml">Automation</a>
-    <a href="/network.shtml">Network</a>   
-    <a href="/time.shtml">Time</a>     
-    <a href="/syslog.shtml">Syslog</a>  
-    <a href="/mqtt.shtml">MQTT</a>   
-    <a href="/units.shtml">Foibles</a>   
-    <a href="/software_load.shtml">Update</a>        
-    <a href="/status.shtml">Status</a>    
+    <a href="/network.shtml">System</a>         
   </div>
 
 

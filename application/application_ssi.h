@@ -1109,6 +1109,6 @@
     x(autoe31) \
     x(autoe32)
 
-    u16_t application_ssi_handler(int iIndex, char *pcInsert, int iInsertLen, void *connection_state);
+    u16_t application_ssi_handler(int iIndex, char *pcInsert, int iInsertLen, void *connection_state, int *error_status);
 
     #endif
